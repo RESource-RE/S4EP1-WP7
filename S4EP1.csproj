@@ -12,6 +12,14 @@
 	</PropertyGroup>
 
 	<ItemGroup>
+	  <Compile Remove="Sonic4ep1\Strings.cs" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <EmbeddedResource Remove="Sonic4ep1\Strings.resx" />
+	</ItemGroup>
+
+	<ItemGroup>
 	  <Reference Include="Microsoft.Xna.Framework">
 	    <HintPath>..\..\..\..\..\Windows\Microsoft.NET\assembly\GAC_32\Microsoft.Xna.Framework\v4.0_4.0.0.0__842cf8be1de50553\Microsoft.Xna.Framework.dll</HintPath>
 	  </Reference>
@@ -27,5 +35,9 @@
 	  <Reference Include="Microsoft.Xna.Framework.Input.Touch">
 	    <HintPath>..\..\..\..\..\Windows\Microsoft.NET\assembly\GAC_MSIL\Microsoft.Xna.Framework.Input.Touch\v4.0_4.0.0.0__842cf8be1de50553\Microsoft.Xna.Framework.Input.Touch.dll</HintPath>
 	  </Reference>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Folder Include="Sonic4ep1\" />
 	</ItemGroup>
 </Project>
